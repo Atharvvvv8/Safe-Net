@@ -1,0 +1,4 @@
+Task,Model,Accuracy,Precision,Recall,Weighted F1,Macro F1,Training Time (seconds)
+multiclass,Random Forest,0.8561,0.8903,0.8561,0.8637,0.8678,3.97
+multiclass,Gradient Boosting,0.8508,0.8972,0.8508,0.8586,0.8662,15.16
+multiclass,Decision Tree,0.8552,0.8762,0.8552,0.861,0.8606,1.89

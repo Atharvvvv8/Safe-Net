@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw and processed datasets
+data/
+
+# Trained machine learning models
+models/
+
+# Ignore reports by default
+reports/*
+
+# Include audited aggregate evaluation reports
+!reports/audited/
+reports/audited/*
+!reports/audited/*.csv
+!reports/audited/*.txt
+
+# Include validation reports and confusion matrices
+!reports/binary_validation_report.csv
+!reports/binary_validation_confusion_matrix.csv
+!reports/multiclass_validation_report.csv
+!reports/multiclass_validation_confusion_matrix.csv
+
+# Exclude row-level validation predictions
+reports/*_validation_predictions.csv
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

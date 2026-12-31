@@ -1,0 +1,4 @@
+Task,Model,Accuracy,Precision,Recall,Weighted F1,Macro F1,Training Time (seconds)
+binary,Decision Tree,0.9693,0.9691,0.9693,0.9692,0.9351,2.11
+binary,Random Forest,0.9674,0.9698,0.9674,0.9682,0.9347,3.63
+binary,Gradient Boosting,0.9544,0.9641,0.9544,0.9568,0.9145,8.23

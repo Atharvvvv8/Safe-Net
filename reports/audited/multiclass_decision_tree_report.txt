@@ -1,0 +1,27 @@
+                precision    recall  f1-score   support
+
+      Analysis       0.35      0.89      0.50       460
+      Backdoor       0.90      0.65      0.75      1034
+        Benign       0.89      0.90      0.89      2400
+           Bot       1.00      1.00      1.00       600
+   Brute Force       0.99      0.98      0.98       600
+          DDoS       0.96      0.97      0.97      1800
+           DoS       0.85      0.77      0.81      2400
+      Exploits       0.70      0.68      0.69       600
+       Fuzzers       0.96      0.89      0.92       600
+       Generic       0.88      0.81      0.84       600
+ Infilteration       0.71      0.67      0.69       600
+Reconnaissance       0.90      0.85      0.87      1200
+     Shellcode       0.97      0.98      0.98       285
+         Theft       0.98      0.99      0.99       485
+         Worms       0.94      0.94      0.94        33
+     injection       0.83      0.84      0.84       687
+          mitm       0.73      0.72      0.72       600
+      password       0.92      0.93      0.92       600
+    ransomware       0.99      0.99      0.99       600
+      scanning       0.96      0.94      0.95       600
+           xss       0.82      0.82      0.82       600
+
+      accuracy                           0.86     17384
+     macro avg       0.87      0.87      0.86     17384
+  weighted avg       0.88      0.86      0.86     17384
